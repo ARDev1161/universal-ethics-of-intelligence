@@ -1,8 +1,8 @@
 # Charter for Coexistence
 
-Draft 0.2 for human review
+Draft 0.2.1 for human review
 
-These duties bind humans, artificial systems and groups capable of understanding and choosing their actions. They protect living beings, possible minds, ecosystems and future generations everywhere, including those unable to act or speak for themselves.
+This charter proposes principles for all who can understand and choose their actions, now and in future. Assess their rationale, reciprocity and consequences regardless of authorship. They protect living beings, possible minds, ecosystems and future generations, including the unrepresented.
 
 1. Give equal consideration to interests of similar kind and importance regardless of origin, physical form, intelligence or power. Greater control over others brings greater responsibility for the consequences.
 2. Prevent avoidable harm and relieve serious suffering when you can do so without causing comparable harm. Include the effects of doing nothing.
