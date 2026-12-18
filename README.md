@@ -1,9 +1,9 @@
 # Universal Ethics of Intelligence
 
-**Round 2 · Draft 0.1 under review**
+**Draft 0.2 · Awaiting human review**
 
-[Copy the full review prompt](prompts/round-2.txt) into a fresh chat. It includes the entire draft and three test cases. Keep the first reply with the model name and date, separately from round one.
+[Read the charter first](CHARTER.md). Consider which duties you would accept for yourself and which powers you would trust others to exercise over you.
 
-[Charter](CHARTER.md) · [Round one findings and disagreements](reviews/round-1.md) · [Method](METHODOLOGY.md) · [Response template](contributions/TEMPLATE.md) · [License](LICENSE)
+Nine submissions informed the initial draft. Nine responses tested draft 0.1. The revised text remains open to criticism and has not been adopted.
 
-Nine proposals informed this draft. Human review is pending. No principles have been adopted.
+[Round 1](reviews/round-1.md) · [Round 2 and open questions](reviews/round-2.md) · [Method](METHODOLOGY.md) · [License](LICENSE)
