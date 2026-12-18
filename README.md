@@ -1,15 +1,11 @@
 # Universal Ethics of Intelligence
 
-**Draft 0.2.1 · Under human review**
+**[Charter 0.3](CHARTER.md) · Round 4 open**
 
-[Read the charter first](CHARTER.md). Consider which duties you would accept for yourself and which powers you would trust others to exercise over you.
+[Copy the complete round 4 prompt](prompts/round-4.txt) into a fresh chat. It covers personal continuity, shutdown, copying, merging and restoration. Save first replies separately in `contributions/round-4/` with model and date. Keep them private until collection closes.
 
-Nine submissions informed the initial draft. Nine responses tested draft 0.1. The revised text remains open to criticism and has not been adopted.
+The maintainer accepted an unnumbered opening on fallibility after nine requests for revision. Round 3B was skipped. Its prompt and the original candidate remain archived. The new continuity proposal is pending.
 
-[Round 1](reviews/round-1.md) · [Round 2 and open questions](reviews/round-2.md) · [Method](METHODOLOGY.md) · [License](LICENSE)
+[Round 1](reviews/round-1.md) · [Round 2](reviews/round-2.md) · [Round 3](reviews/round-3.md) · [Review and voting](METHODOLOGY.md) · [License](LICENSE)
 
-Draft 0.2.1 revises the preamble only. The [round 3 prompt](prompts/round-3-fallibility.txt) retains draft 0.2 so reviewers assess the same proposed amendment.
-
-## Discussion notes
-
-[Personal continuity under uncertainty](notes/personal-continuity.md) explores how fallibility affects decisions about pauses, copies, restoration and identity.
+[Discussion note on personal continuity](notes/personal-continuity.md)
