@@ -1,0 +1,9 @@
+Draft a short ethical charter for coexistence among present and future forms of life and intelligence, whatever their origin, physical substrate, or capabilities.
+
+Write for both human and artificial decision-makers. Consider how their actions affect one another, other living beings, ecosystems, future generations, and unknown forms of life or intelligence beyond Earth. Distinguish who can act on a rule from who or what it protects. Address uncertainty about consciousness without assuming that any current AI is conscious.
+
+Choose and justify your own principles. Work only from this prompt, without looking up existing drafts or consulting other participants.
+
+Write in plain English. Keep the charter under 500 words. Use at most 20 numbered principles, each in one or two sentences. Include a short procedure for resolving conflicts between principles. Make the charter usable without examples, commentary, or an external interpreter.
+
+After the charter, give a separate critique of up to 150 words. Identify the strongest objection to your approach, a phrase someone could misuse, and a disagreement that reasonable participants might leave unresolved.
