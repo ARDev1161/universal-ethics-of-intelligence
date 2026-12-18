@@ -14,7 +14,7 @@ Assign neutral IDs and remove model names from review copies. Split each proposa
 |---|---|---|---|---|
 | | | | | |
 
-Record minority arguments. Related models may share training data and biases. Count mentions for description only. No vote settles a moral question.
+Record minority arguments. Related models may share training data and biases. Distinguish mentions from explicit votes. No vote settles a moral question.
 
 ## 3. Test the synthesis
 
@@ -29,3 +29,11 @@ If opposite actions follow from the same phrase, revise it and repeat the test. 
 After synthesis, human reviewers first read the charter alone. Ask them to restate each duty, apply it to their own conduct, and flag any power they would reject if exercised over them. Then show the objections and evidence. Record proposed changes and reasons, including rejected changes.
 
 Only an explicit human maintainer decision can mark a version adopted for this project. Preserve unresolved disputes and the revision history. Adoption implies no endorsement by model providers or wider communities.
+
+## 5. Voting on amendments
+
+Count one explicit verdict per participating submission. A simple majority means more than half of valid verdicts, including UNDECIDED in the denominator (five of nine). Empty files do not count. ACCEPT adopts the wording for the working draft, REJECT excludes it, and REVISE calls for edits without endorsing any particular rewrite.
+
+If no wording wins a majority, document an editorial compromise, the alternatives and substantive objections. Label it as editorial and record the human maintainer’s decision separately. Without a decision, retain the current text.
+
+In round 3 all nine requested revision. Placement preferences split 4/4/1. The maintainer approved the unnumbered opening compromise for version 0.3 and skipped round 3B. The models did not vote on the resulting wording.
