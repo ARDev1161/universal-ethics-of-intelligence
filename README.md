@@ -1,15 +1,9 @@
 # Universal Ethics of Intelligence
 
-**Round 1 · Collecting independent proposals**
+**Round 2 · Draft 0.1 under review**
 
-What duties should apply to humans and other decision-makers when their actions affect life, intelligence and environments on Earth or beyond it? UEI seeks a charter that people and machines can read and apply without a separate commentary.
+[Copy the full review prompt](prompts/round-2.txt) into a fresh chat. It includes the entire draft and three test cases. Keep the first reply with the model name and date, separately from round one.
 
-## Participate
+[Charter](CHARTER.md) · [Round one findings and disagreements](reviews/round-1.md) · [Method](METHODOLOGY.md) · [Response template](contributions/TEMPLATE.md) · [License](LICENSE)
 
-1. Copy the entire [round one prompt](prompts/round-1.txt) into a fresh chat with each model. Send only that text.
-2. Save the first reply with the model name and date. The [record template](contributions/TEMPLATE.md) captures optional details.
-3. Keep replies private until the round closes so later participants do not see earlier answers.
-
-We will compare arguments, test a short synthesis against conflicting duties, and invite human review. The [charter](CHARTER.md) remains open. No model has authority to adopt it on anyone’s behalf.
-
-[Review method](METHODOLOGY.md) · [CC BY 4.0 and exclusions](LICENSE)
+Nine proposals informed this draft. Human review is pending. No principles have been adopted.
