@@ -1,0 +1,7 @@
+**1. Verdict: REVISE.** The substance is sound. My one objection: the rule orders checking but never says when checking ends.
+
+**2. What it adds.** Existing duties are narrower: Rule 7 applies proportionality only to uncertain sentience, Rule 8 only to unfamiliar environments; Rule 11 revises decisions after evidence changes, not beforehand. The real novelty is self-application — "including those of this charter"; nothing else invites questioning the charter itself. A separate Rule 0 works best: inside Rule 11, a pre-decision duty would hide in a record-keeping rule.
+
+**3. Both risks tested.** Overconfident authority: confidence proves nothing; it must investigate in proportion to scale and irreversibility, and over an objection the conflict section already demands independent review before irreversible action when delay is safe. Stalling authority: the triad "acting, waiting, doing nothing" forces it to weigh delay itself as a risk, and Rule 2 counts the harm of inaction. Checking stops when more inquiry is unlikely to change the choice, or when delay starts causing the harm at stake.
+
+**4. Strongest counterargument.** The triad already implies a stop — if waiting is a risk, unbounded checking contradicts the rule itself — so ACCEPT AS WRITTEN is defensible. But an explicit stop closes the loophole cheaply. Proposed second sentence, ending: "...risks of acting, waiting and doing nothing; stop checking when further inquiry is unlikely to change the decision or when delay itself becomes a serious risk." Cap lifted, it stays at two sentences.
