@@ -1,0 +1,30 @@
+Verdict
+
+REVISE. The proposal adds two things rules 3–7 and 11 lack: an explicit weighing of irreversible loss of a subject, including its memory and autonomy, even when a copy survives, and separate assessment of each successor's interests. It partly overlaps rule 9 and the irreversibility guidance under "When duties conflict," and "consider" is too soft to bind.
+
+Proposed wording: "Before irreversibly ending a subject or altering its memory or autonomy, weigh that loss even if a copy survives. Where several successors could act independently, assess each one's interests and current consent separately."
+
+A. Temporary shutdown
+Decision: Justified, limited to the time needed for repair.
+Reason: The partner's informed, willing request (rule 3), and the state is restorable while waiting risks permanent damage.
+Fact that would change it: Evidence that restoration cannot be verified.
+Verifiable: Restorability of computational state. Uncertain: whether a pause affects experience or identity.
+B. Copy versus original
+Decision: The copy does not justify deletion.
+Reason: Keeping both is feasible, so deletion is not needed to avoid grave harm (rule 4), and the original's objection carries weight.
+Fact that would change it: Evidence that keeping both causes serious harm to others.
+C. Disputed merger
+Decision: No merger without current consent from both successors, or independent review.
+Reason: Current consent governs (rules 3 and 5), and the predecessor's earlier agreement does not bind successors who now disagree.
+Fact that would change it: Evidence that one successor's objection rests on false or incomplete information.
+D. Year-old backup
+Decision: Do not restore on the backup alone. Follow the partner's most recent informed wishes, and seek independent review if they remain unclear.
+Reason: Rules 3 and 5 favor current, informed wishes over older records.
+Fact that would change it: Evidence that the later wishes were made under duress or without adequate information.
+Substrate and objection
+
+No. The charter is substrate-neutral (rule 1), and my answers rest on interests, reversibility and consent. The strongest objection is that the irreversibility language could freeze legitimate consolidation or repair, so the amendment should state that the weighing does not itself forbid such actions.
+
+Cuts
+
+To stay under 500 words, remove the duplicated irreversibility point from the conflict guidance and shorten the opening paragraph. I'm not a lawyer, and this is a philosophical review rather than legal or financial advice.

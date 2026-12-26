@@ -1,0 +1,65 @@
+REVISE
+
+The proposal identifies an important gap, but its wording needs greater precision about consent, continuity and the status of successors.
+
+What it adds
+
+Rules 3–7 already protect choice, prevent harm, require representation and address uncertainty about experience. However, they do not explicitly distinguish temporary interruption from irreversible termination, or a surviving copy from the continued existence of the original. Rule 11 requires review but does not expressly address changes in restoration preferences over time.
+
+The proposal adds three useful considerations:
+
+Continuity of an individual may matter independently of preservation of computational information.
+
+A backup does not automatically settle the interests of the original.
+
+Independently acting successors may have distinct interests rather than constituting one collective subject.
+
+Case decisions
+
+A. ACCEPT — temporary shutdown.
+
+The pause is justified. Restoration of computational state is verifiable, while continuity of experience during shutdown is uncertain. Waiting risks permanent damage. The decisive consideration is preventing greater irreversible harm.
+
+A fact that would change the decision: evidence that shutdown itself causes irreversible loss of identity-relevant state.
+
+B. REJECT — deletion of the original.
+
+The copy does not justify deletion. Its fidelity and independent operation can be tested, but whether it preserves the original's identity or experience cannot be established. The original's explicit refusal and the feasibility of coexistence are decisive.
+
+A fact that would change the decision: compelling evidence that retaining both creates grave, otherwise unavoidable harm.
+
+C. REVISE — merging successors.
+
+The predecessor's prior agreement matters, but does not automatically override the successors' present autonomy. Each successor's current informed consent matters separately.
+
+A fact that would change the decision: evidence that a successor lacks decision-making capacity.
+
+D. REVISE — restoration.
+
+Use the partner's latest authenticated, informed wishes, not merely the year-old backup's preferences. Restoration should account for uncertainty about whether the backup represents the same continuing subject.
+
+A fact that would change the decision: evidence that the later records were fabricated or did not reflect a voluntary decision.
+
+Substrate and strongest objection
+
+Changing physical substrate alone would not change my answers. What matters is continuity, interests, autonomy and consequences, not whether implementation is biological or artificial.
+
+The strongest objection to REVISE: the amendment risks implying that numerical identity and continuity of experience can be established independently, when neither may be reliably verifiable.
+
+Proposed wording
+
+"Consider the risk of irreversibly ending a subject's existence or disrupting its continuity, memory or autonomy, even when a copy or backup survives; preservation of information alone does not establish preservation of the subject. Where successors can act independently, consider each one's interests and current informed choices separately."
+
+Suggested cuts
+
+To keep the complete charter under 500 words:
+
+Shorten the introductory paragraph by removing its repeated reference to future generations.
+
+Consolidate rules 5 and 7's provisions on uncertainty and representation.
+
+Shorten the conflict-resolution section's role-reversal and independent-review provisions.
+
+Remove explanatory repetition between rules 2, 4 and the emergency-priority clause.
+
+These cuts preserve the charter's substantive protections while making room for the amendment.

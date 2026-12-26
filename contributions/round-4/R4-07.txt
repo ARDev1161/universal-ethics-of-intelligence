@@ -1,0 +1,8 @@
+REVISE. It extends Rule 3 (consent) and 7 (uncertain experience) to digital continuity, adding identity-tracking to Rule 11.
+A: Pause justified. Reason: Restorable state preserves autonomy; delay causes grave harm. Change fact: State is unrecoverable. (Verifiable: hardware state; Uncertain: continuity of paused experience).
+B: Deletion unjustified. Reason: Original’s refusal overrides copying. Change fact: Original consented to deletion. (Verifiable: consent logs; Uncertain: copy's independent identity).
+C: Current successors’ consent matters. Reason: Rule 3 requires present choice; past agreements cannot bind divergent present interests. Change fact: Successors share unbroken consciousness. (Verifiable: current disagreement; Uncertain: psychological continuity).
+D: Later records guide. Reason: Rule 3 prioritizes current choices. Change fact: Backup is the sole entity. (Verifiable: chronological logs; Uncertain: identity of restored being).
+Substrate changes alter nothing. Strongest objection: Over-weighting fragmented successor interests could paralyze necessary system updates.
+Revised wording: Respect a subject's continuity of memory and autonomy; treat independent successors as distinct entities. Do not irreversibly end an existence without current consent, even if backups exist.
+Cuts: Merge the final three "conflict" bullets into: "Prevent grave harm before lesser benefits, preferring reversible options. Seek independent review if gaining at another’s expense, and question this charter openly."

@@ -1,10 +1,10 @@
 # Universal Ethics of Intelligence
 
-**[Charter 0.3](CHARTER.md) · Round 4 open**
+**[Charter 0.3](CHARTER.md) · Round 4 collected**
 
-[Copy the complete round 4 prompt](prompts/round-4.txt) into a fresh chat. It covers personal continuity, shutdown, copying, merging and restoration. Save first replies separately in `contributions/round-4/` with model and date. Keep them private until collection closes.
+[Round 4 review](reviews/round-4.md) · [Responses](contributions/round-4/) · [Proposed 0.4](drafts/0.4.md)
 
-The maintainer accepted an unnumbered opening on fallibility after nine requests for revision. Round 3B was skipped. Its prompt and the original candidate remain archived. The new continuity proposal is pending.
+Seven of nine reviewers requested revision of the [continuity proposal](prompts/round-4.txt). Two accepted it. The editorial draft awaits human review. Charter 0.3 remains unchanged.
 
 [Round 1](reviews/round-1.md) · [Round 2](reviews/round-2.md) · [Round 3](reviews/round-3.md) · [Review and voting](METHODOLOGY.md) · [License](LICENSE)
 

@@ -1,0 +1,16 @@
+REVISE — substance sound, wording needs tightening.
+
+What it adds: rules 3–5 protect expressed choices but not the persistence of the chooser; 6–7 cover created dependents and uncertain experience, not identity continuation or branching; 11 gains a concrete reviewable criterion — continuity and non-aggregation of successors.
+
+A. Pause justified. Decisive: informed consent (rule 3) plus restored continuity; delay risks graver, irreversible harm. Would change: evidence restoration won't preserve memory/autonomy. Verifiable: state fidelity, consent; uncertain: whether the gap matters experientially — the partner is best judge.
+B. Deletion not justified; keep both. Decisive: a copy's survival doesn't cancel the original's refusal — the clause's core. Would change: informed withdrawal of the objection. Verifiable: both running, costs, fidelity; uncertain: whether they share one identity — precaution forbids resolving that by deletion (rule 7).
+C. Each successor's current consent, jointly required. Decisive: present refusals bind; rule 11 makes prior decisions revisable, and the clause treats successors as distinct parties. Would change: demonstration they form one undivided mind, or both now consenting. Verifiable: each expression; uncertain: identity link to the predecessor.
+D. Later documented wishes govern. Decisive: they are the same continuity's most recent self-expression; rule 11 favors latest reasons over stale backups. If records say "don't restore," don't. Would change: evidence the later records were coerced or made under impaired capacity. Verifiable: dates, authenticity, explicitness; uncertain: whether the restored being would endorse those wishes.
+
+Substrate: No. The clause is functional, not material; only changes disrupting memory/autonomy function would alter answers.
+
+Strongest objection: rules 3–5 plus the reversibility clause arguably already decide A–D, so the amendment risks redundancy, and undefined "successors" could be stretched strategically.
+
+Revised wording: "Before irreversibly ending a subject's existence or disrupting its memory and autonomy, weigh the subject's own stake in continuing; copies or backups do not by themselves replace it. Each independent successor is a separate party whose consent is sought on its own behalf."
+
+Cuts: trim the preamble's second sentence; compress rule 3's capacity definition; merge the emergency bullet into rule 4; shorten rules 8–9 and the role-reversal bullet to their imperatives.

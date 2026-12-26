@@ -1,0 +1,12 @@
+ACCEPT. This proposal clarifies that "existence" is not merely the availability of a backup, bridging the gap between Rule 3 (voluntary choice) and Rule 7 (uncertain capacity) by addressing the specific continuity of autonomy and memory.
+
+A. Justified. Reason: Temporary shutdown is reversible and prevents permanent damage (Rule 2). Fact: If shutdown caused irreversible memory loss, it would not be.
+B. No. Reason: The original's objection is a voluntary choice (Rule 3) that outweighs a cost-saving benefit. Fact: If the original were in a state of grave harm (Rule 4), deletion might be reconsidered.
+C. The successors. Reason: Current autonomy outweighs a predecessor's past agreement. Fact: If merging were the only way to prevent catastrophic loss, the prior agreement might carry more weight.
+D. The partner's later records. Reason: Rule 11 requires revising decisions as evidence changes; the most recent expression of will is the most accurate. Fact: If the backup's restoration were the only way to prevent grave harm to others (Rule 4), restoration would lead.
+
+Verified: The existence of a copy. Uncertain: Whether a copy shares a continuous "self" or experience with the original.
+
+Substrate changes do not change these answers as Rule 1 mandates equal consideration regardless of physical form. The strongest objection is that "interests" of multiple successors could create an infinite demand for resources, potentially contradicting Rule 9.
+
+To keep the charter under 500 words, combine Rules 1 and 2 into a single "Core Duties" section and merge Rules 10 and 11 into a "Transparency and Accountability" rule.

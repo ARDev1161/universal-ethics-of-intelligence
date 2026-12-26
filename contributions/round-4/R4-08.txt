@@ -1,0 +1,30 @@
+I’ll count the charter’s words first, so the cuts I suggest actually bring it under 500.
+
+**REVISE**
+
+Rules 3–7 and 11 cover consent, dependency, uncertainty and review. The proposal adds that backups do not cancel loss and that successors count separately. However, “consider” gives no decision standard, and prior agreements go unaddressed.
+
+**A. Pause: yes.** The partner consents, and waiting risks permanent damage. *Would change it:* evidence that restoration is unreliable.
+
+**B. Delete: no.** The copy does not replace the original’s refusal, and cost alone is not grave harm. *Would change it:* the original’s informed, voluntary consent.
+
+**C. Merge: not now.** Both successors’ current consent matters; the predecessor’s agreement is only evidence. *Would change it:* both freely agreeing.
+
+**D. Restore: follow the latest reliable wishes**, assessed by an independent representative. The backup cannot know what it later came to want. *Would change it:* evidence that the records are inauthentic or the change was coerced.
+
+**Verifiable:** state integrity, record authenticity, behaviour and expressed choices.
+**Uncertain:** whether anyone experiences anything, and whether a copy continues the same subject.
+
+**Substrate:** changing it alone alters nothing. It matters only if it affects restorability or evidence of experience.
+
+**Strongest objection:** if identity consists in preserved pattern, deleting a synchronised copy may lose little, so this wording could overprotect duplicates and burden others. I accept that cost because the error is irreversible.
+
+**Proposed wording**
+
+> Before pausing, copying, merging, restoring or deleting a possible subject, weigh irreversible loss of its existence, memory or autonomy; a surviving copy or backup alone never justifies that loss. Consider each successor’s interests and current choices separately; a predecessor’s agreement does not bind them.
+
+**Cuts** (480 words + 44 − 25 = 499)
+
+- “Assess their rationale, reciprocity and consequences regardless of authorship.”
+- “Anyone can be wrong, regardless of power, ability or confidence.”
+- “For comparable risks, prefer reversible options.” (Reversibility is already compared.)

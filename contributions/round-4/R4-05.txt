@@ -1,0 +1,22 @@
+VERDICT: ACCEPT
+
+This amendment strengthens the charter by explicitly addressing risks to existence, memory, and autonomy—critical gaps in rules 3–7 and 11. It clarifies that even preserved copies or backups must respect the original subject’s continuity, adding nuance to the charter’s general principles.
+
+Explanation of Cases:
+
+A (Temporary shutdown): Pause is justified (Rule 3’s "informed choice" and Rule 7’s precautionary principle). Fact change: If restoration fails, the decision would harm the subject.
+B (Faithful copy): Deletion is justified (Rule 4’s "no less restrictive option" and Rule 11’s review requirement). Fact change: If the copy develops independent interests, both must consent.
+C (Merging successors): Predecessor’s prior consent matters less than current successors’ (Rule 5’s "ask affected parties"). Fact change: If successors’ disagreement stems from coercion, their consent is invalid.
+D (Year-old backup): Current wishes guide decisions (Rule 3’s "informed choice"). Fact change: If the backup’s state reflects the subject’s past values, it may override later changes.
+
+Physical Substrate: Changing the substrate (e.g., biological to digital) doesn’t alter answers, as the principles focus on continuity of experience, not form.
+
+Strongest Objection: The amendment risks overcomplicating decisions by introducing "successor interests" without clear criteria for their independence (Rule 11’s review may not suffice).
+
+Revised Wording (if needed):
+"When successors act independently, assess each’s interests separately, prioritizing the original subject’s continuity unless successors demonstrate distinct, enduring autonomy."
+
+Cuts to Charter:
+
+Merge Rules 6–7 into a single principle on dependency and precaution.
+Shorten Rule 11 to: "Record consequential decisions and allow independent review; revise as evidence changes."

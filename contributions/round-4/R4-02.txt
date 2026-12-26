@@ -1,0 +1,21 @@
+REVISE
+
+Adds to 3–7 & 11: Addresses existential termination, memory/autonomy disruption despite backups/copies, and separate standing for multiple independent successors. Rules 3–7 cover choice, overrides, representation, dependency, and experience uncertainty; rule 11 covers record-keeping, monitoring, and revision—none explicitly treat copy-non-equivalence or branching successor interests.
+
+Cases (verified facts vs. identity/experience uncertainty):
+
+A (Pause): Yes. Reason: Restorable state avoids permanent damage per a willing request. Flip: Proof restoration destroys continuity or harm. Verified: Consent and repair risk. Uncertain: Subjective continuity during pause.
+
+B (Delete original): No. Reason: Copy does not replace non-consenting original; cost alone does not justify lethal/disruptive harm. Flip: Original consents or poses grave harm to others. Verified: Objection and feasibility. Uncertain: Whether copy preserves original identity/experience.
+
+C (Merge successors): Both successors’ current consent. Reason: Independent successors have separate interests; prior predecessor consent binds less than current autonomy. Flip: Successors lack choice capacity or face grave harm. Verified: Divergence and prior agreement. Uncertain: True successor continuity from predecessor.
+
+D (Year-old backup, later refusal): Later wishes guide against restoration, or weigh care/harm if restoration is sought. Reason: Updated wishes and memory/autonomy stakes outweigh stale restoration preferences. Flip: Proof later wishes were coerced or non-authentic. Verified: Backup age and later records. Uncertain: Identity of restored entity vs. prior subject.
+
+Substrate: Changing physical substrate alone would not change answers.
+
+Strongest objection: Treating copies or backups as non-equivalent risks over-protecting non-conscious processes or blocking beneficial merging.
+
+Revision: Weigh risks of irreversibly ending a subject or disrupting its memory and autonomy, even when copies or backups exist. Treat each independent successor’s interests separately.
+
+Cuts (under 500 words): Trim preamble/fallibility repetition and tighten "When duties conflict" bullets.

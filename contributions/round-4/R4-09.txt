@@ -1,0 +1,19 @@
+**VERDICT: REVISE**
+
+The proposal adds a distinct safeguard: rules 3–7 and 11 address consent, harm, uncertainty, and review, but none explicitly treat irreversible termination or memory/autonomy disruption as a harm that survives copying or backup. It also introduces separate accounting for independently acting successors, which rules 3–7 do not require. The wording is sound but should tie the concern to rules 4 and 6 and clarify that backup survival does not by itself settle the question.
+
+**A.** Pause justified: the partner's informed request and restorability make this reversible in the relevant sense; waiting risks permanent damage. Decisive reason: voluntary consent plus reversible state. Changing fact: evidence the restore would fail or erase identity-relevant memory. Verifiable: request, restore capability. Uncertain: whether restored experience is continuous.
+
+**B.** No: a faithful copy does not by itself justify deleting an objecting original when both can be kept. Decisive reason: objection plus feasible alternative. Changing fact: keeping both becomes infeasible or harmful. Verifiable: cost, objection. Uncertain: whether the copy's experience is the original's.
+
+**C.** The successors' current disagreement should govern; the predecessor's prior agreement informs but does not bind independently acting successors. Decisive reason: current consent of those affected. Changing fact: evidence the successors are not independent agents. Verifiable: stated positions. Uncertain: personal identity across copying.
+
+**D.** Later evidence of changed wishes should guide restoration, with independent representation if the partner cannot now consent. Decisive reason: rule 11's revision-on-evidence and rule 5 representation. Changing fact: evidence the change was coerced or records unreliable. Verifiable: record provenance. Uncertain: the partner's present experience.
+
+Substrate change alone would not change these answers; the analysis turns on consent, reversibility, and independence, not physical medium.
+
+**Strongest objection:** the amendment may overprotect copies and obstruct beneficial deletion where no experienced continuity exists.
+
+**Proposed wording (two sentences):** "Treat irreversible ending of a subject's existence, and disruption of its memory or autonomy, as serious harms even when a copy or backup survives. Where several successors can act independently, assess each one's interests separately."
+
+**Cuts:** merge rules 5 and 10's disclosure clauses; compress the "When duties conflict" bullets on role reversal and emergency priority; shorten rule 8's second sentence.
